@@ -1,0 +1,35 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name": "datadog",
+    "description": "Decide, name, and write custom Datadog APM spans in PHP projects.",
+    "version": "0.4.0",
+    "author": {
+        "name": "Gregoire Giraud"
+    },
+    "license": "MIT",
+    "keywords": [
+        "datadog",
+        "apm",
+        "tracing",
+        "php",
+        "symfony"
+    ],
+    "homepage": "https://github.com/GregoireGiraud/datadog-toolkit",
+    "repository": "https://github.com/GregoireGiraud/datadog-toolkit",
+    "extensions": {
+        "com.openai": {
+            "interface": {
+                "displayName": "Datadog",
+                "shortDescription": "Trace PHP and Symfony apps",
+                "longDescription": "Decide which PHP operations deserve a custom Datadog span, then name, enrich, and write ddtrace hooks kept in a datadog/ directory.",
+                "developerName": "Gregoire Giraud",
+                "category": "Developer Tools",
+                "capabilities": [
+                    "Interactive",
+                    "Write"
+                ],
+                "defaultPrompt": "Use the Datadog PHP tracing workflow."
+            }
+        }
+    }
+}

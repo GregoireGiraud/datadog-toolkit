@@ -1,0 +1,52 @@
+{
+    "name": "ggiraud/datadog-toolkit",
+    "description": "Opinionated Symfony instrumentation for Datadog PHP 2.x",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "ext-mbstring": "*",
+        "composer-runtime-api": "^2.2",
+        "psr/log": "^3.0",
+        "symfony/config": "^8.1",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/event-dispatcher": "^8.1",
+        "symfony/http-foundation": "^8.1",
+        "symfony/http-kernel": "^8.1"
+    },
+    "conflict": {
+        "ext-ddtrace": "<2 || >=3"
+    },
+    "require-dev": {
+        "api-platform/metadata": "^5.0",
+        "api-platform/state": "^5.0",
+        "damienharper/auditor": "^4.4",
+        "datadog/dd-trace": "^2.0",
+        "doctrine/orm": "^3.6",
+        "doctrine/persistence": "^4.0",
+        "easycorp/easyadmin-bundle": "^5.10",
+        "mcp/sdk": "^0.9",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^13.4",
+        "symfony/form": "^8.1",
+        "symfony/security-bundle": "^8.1",
+        "symfony/security-core": "^8.1",
+        "symfony/security-http": "^8.1",
+        "symfony/serializer": "^8.1",
+        "symfony/validator": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ggiraud\\DatadogToolkit\\": "src/"
+        },
+        "files": [
+            "src/helpers.php",
+            "src/bootstrap.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ggiraud\\DatadogToolkit\\Tests\\": "tests/"
+        }
+    }
+}
