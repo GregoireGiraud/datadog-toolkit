@@ -18,3 +18,7 @@ another Datadog site, change the host in [mcp.json](mcp.json); the first use
 starts an OAuth login.
 
 Skills use portable Agent Plugins 1.0 packaging for Codex, Copilot, and Claude Code.
+
+## Installation
+
+Clone this repository and use the `plugin/` directory as the plugin root in a client supporting Agent Plugins 1.0. For a skills-only setup, copy `skills/datadog-php-tracing` from this directory into your project's `.agents/skills/` for Codex or Copilot, or `.claude/skills/` for Claude Code. This does not install the optional EU MCP connection.
