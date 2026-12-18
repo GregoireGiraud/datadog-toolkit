@@ -25,7 +25,7 @@
         "doctrine/orm": "^3.6",
         "doctrine/persistence": "^4.0",
         "easycorp/easyadmin-bundle": "^5.10",
-        "mcp/sdk": "^0.9",
+        "mcp/sdk": "^0.10",
         "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^13.4",
         "symfony/form": "^8.1",
