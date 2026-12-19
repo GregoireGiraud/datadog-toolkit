@@ -4,10 +4,9 @@ Symfony 8.1+ instrumentation for PHP 8.5+ and ddtrace 2.x. It adds application s
 
 ## Install
 
-Until Packagist indexes the release, run these commands from your Symfony project.
+Install [Datadog Toolkit from Packagist](https://packagist.org/packages/ggiraud/datadog-toolkit) from your Symfony project root.
 
 ```sh
-composer config repositories.datadog-toolkit vcs https://github.com/GregoireGiraud/datadog-toolkit
 composer require 'ggiraud/datadog-toolkit:^0.1'
 ```
 
