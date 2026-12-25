@@ -20,7 +20,7 @@
     "require-dev": {
         "api-platform/metadata": "^5.0",
         "api-platform/state": "^5.0",
-        "damienharper/auditor": "^4.4",
+        "damienharper/auditor": "^5.3",
         "datadog/dd-trace": "^2.0",
         "doctrine/orm": "^3.6",
         "doctrine/persistence": "^4.0",
